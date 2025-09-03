@@ -1,0 +1,126 @@
+/*
+====================================
+Medium Screen - Others
+====================================
+*/
+@media screen and (min-width: 992px) and (max-width: 1200px) {
+
+     .review_section .swiper-button-prev {
+    top: 99%;
+    left: 44%;
+  }
+
+  .review_section .swiper-button-next {
+     top: 99%;
+     left: 50%;
+  }
+
+}
+
+/*
+====================================
+Small Screen - Tablate
+====================================
+*/
+@media screen and (min-width: 768px) and (max-width: 991px) {
+   .swiper-button-prev {
+    left: 1%;
+  }
+
+  .swiper-button-next {
+    right: 86%;
+  }
+
+   .review_section .swiper-button-prev {
+    top: 99%;
+    left: 43%;
+  }
+
+  .review_section .swiper-button-next {
+     top: 99%;
+     left: 50%;
+  }
+
+
+}
+
+/*
+====================================
+Small Screen - Mobile
+====================================
+*/
+@media screen and (min-width: 576px) and (max-width: 767px) {
+	.desktop-design {
+		display: none;
+	}
+	.mobile-design {
+		display: block;
+	}
+	 .swiper-button-prev {
+    left: 1%;
+  }
+
+  .swiper-button-next {
+    right: 80%;
+  }
+
+   .swiper-button-prev {
+   	top: 95%;
+    left: 42%;
+  }
+
+  .swiper-button-next {
+  	top: 95%;
+    right: 42%;
+  }
+
+   .review_section .swiper-button-prev {
+    top: 99%;
+    left: 40%;
+  }
+
+  .review_section .swiper-button-next {
+     top: 99%;
+     left: 50%;
+  }
+
+
+
+}
+
+/*
+====================================
+Xtra Small Screen - Small Mobile
+====================================
+*/
+@media screen and (max-width: 576px) {
+  .desktop-design {
+  	display: none;
+  }
+
+  .mobile-design {
+  	display: block
+  }
+
+  .swiper-button-prev {
+  	top: 95%;
+    left: 37%;
+  }
+
+  .swiper-button-next {
+  	top:95%;
+    right: 37%;
+  }
+
+  .review_section .swiper-button-prev {
+    top: 99%;
+    left: 35%;
+  }
+
+  .review_section .swiper-button-next {
+     top: 99%;
+     left: 50%;
+  }
+
+
+}
